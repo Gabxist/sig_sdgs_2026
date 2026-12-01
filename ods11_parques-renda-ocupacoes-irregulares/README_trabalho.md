@@ -3,7 +3,7 @@
 **Equipe:** Gabriel Xisto Vieira e Leonardo Osik Silva  
 **ODS:** [número e nome] · **Meta relacionada:** [número, se pertinente]  
 **Área de estudo e período:** Curitiba, dados do Ippuc e do IBGE de 2010 até 2025  
-**Mapa interativo - Leonardo:** [Abrir mapa no GitHub Pages](https://labgeolivreufpr.github.io/sig_sdgs_2026/ods11_parques-renda-ocupacoes-irregulares/ODS11_areas_verdes/)
+**Mapa interativo - Leonardo:** [Abrir mapa no GitHub Pages](https://labgeolivreufpr.github.io/sig_sdgs_2026/ods11_parques-renda-ocupacoes-irregulares/ODS11_areas_verdes/index.html)
 
 
 
