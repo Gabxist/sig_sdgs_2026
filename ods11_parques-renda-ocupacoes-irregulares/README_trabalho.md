@@ -91,5 +91,5 @@ A análise informa o **ODS 11** (*Tornar as cidades e os assentamentos humanos i
 - NAÇÕES UNIDAS BRASIL. **Objetivo de Desenvolvimento Sustentável 11: cidades e comunidades sustentáveis**. Disponível em: https://brasil.un.org/pt-br/sdgs/11. Acesso em: 29 nov. 2026.
 - QGIS DEVELOPMENT TEAM. **QGIS Documentation: Processing algorithms e documentação do plugin qgis2web**. Disponível em: https://docs.qgis.org/. Acesso em: 29 nov. 2026.
 
-([teste pdf local](sig_sdgs_2026/ods11_parques-renda-ocupacoes-irregulares/resultados/mapa6.pdf))
-([teste mapa local](https://github.com/Gabxist/sig_sdgs_2026/ods11_parques-renda-ocupacoes-irregulares/ODS11_crescimento_pop_e_renda))
+([teste pdf local](/resultados/mapa6.pdf))
+([teste mapa local](https://github.com/Gabxist/sig_sdgs_2026/ods11_parques-renda-ocupacoes-irregulares/ODS11_crescimento_pop_e_renda/))
